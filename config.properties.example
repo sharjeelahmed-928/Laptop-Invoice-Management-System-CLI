@@ -1,0 +1,5 @@
+# Supabase Dashboard -> Project Settings -> API
+# Use the Project URL and Publishable key (or legacy anon key).
+# Never put a service_role/secret key in this desktop application.
+supabase.url=https://YOUR-PROJECT-REF.supabase.co
+supabase.key=YOUR-PUBLISHABLE-OR-ANON-KEY
