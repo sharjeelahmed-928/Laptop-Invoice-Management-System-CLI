@@ -253,7 +253,7 @@ A production deployment would require a trusted backend, Supabase Auth, restrict
 
 ## 🎥 Project Demonstration
 
-**Video Presentation:** _Add your YouTube or Google Drive link here._
+**Video Presentation:** https://youtu.be/IEOrcTe6APQ
 
 The project presentation should demonstrate the application running, explain the design and key implementation choices, and introduce the major workflows and DSA concepts.
 
